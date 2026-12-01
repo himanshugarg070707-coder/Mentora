@@ -90,8 +90,8 @@ For the full university demo, use the same opening prompt and model in both Ment
 
 ## Oracler deployment
 
-- Creator and authenticated MCP use `https://lesson-studio.raghav56.tech`.
-- Learners use `https://lessons.lesson-studio.raghav56.tech/l/<slug>`. The Cloudflare `lesson-studio-learner` Worker has this Custom Domain and its own edge certificate. It forwards lesson reads and video ranges to the proxied `lesson-studio-learner-origin.raghav56.tech` Caddy route. Caddy serves the same application on oracler.
+- Configure the creator and authenticated MCP at `https://mentora.shadowmoon.tech`.
+- Configure the public learner edge at `https://lessons.mentora.shadowmoon.tech/l/<slug>`. The Cloudflare `lesson-studio-learner` Worker needs this Custom Domain and its own edge certificate. It forwards lesson reads and video ranges to the proxied `mentora-learner-origin.shadowmoon.tech` Caddy route. Configure DNS and TLS for the new hosts and ensure they route to the intended edge and origin services.
 - The user service listens on `127.0.0.1:4311` with a private environment file. Its stable code snapshot and state live under `~/.local/share/lesson-studio/app` and `~/.local/state/lesson-studio`. The Caddy site and systemd unit in `deploy/` document that interface.
 - For each merge to `main`, stage that revision and the pinned lesson template. Run `npm ci`, `npm run typecheck`, and `npm test`. The tests build the creator and authoring tools. Ship `dist/creator` and `dist/lesson-tools` with the service files. Verify the authenticated creator, demo, and a rendered diagram after deploying.
 - The origin alias uses the existing single-level wildcard certificate. The Worker sends an origin key that the app verifies on learner requests. Keep the matching values in the Worker secret `LEARNER_ORIGIN_KEY` and the private service environment. The edge forwards no creator credentials, and the alias rejects direct reads. Both Caddy routes preserve the Cloudflare-only firewall policy.

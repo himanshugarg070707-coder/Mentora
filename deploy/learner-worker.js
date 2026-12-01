@@ -1,4 +1,4 @@
-const origin = 'https://lesson-studio-learner-origin.raghav56.tech';
+const origin = 'https://mentora-learner-origin.shadowmoon.tech';
 const published = /^\/l\/[a-f0-9]{32}(?:\/media\/[a-f0-9-]{36}\/(?:audio|video))?$/;
 
 function unavailable(status) {

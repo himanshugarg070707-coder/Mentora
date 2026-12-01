@@ -3,7 +3,7 @@ import test from 'node:test';
 import worker from '../deploy/learner-worker.js';
 
 test('the learner Worker forwards public lesson reads and video ranges only', async t => {
-  const base = 'https://lessons.lesson-studio.raghav56.tech';
+  const base = 'https://lessons.mentora.shadowmoon.tech';
   const slug = 'd1'.repeat(16);
   const lesson = '/l/' + slug;
   const asset = lesson + '/media/8b284060-12cd-44bb-968b-2421758f5c51/video';
@@ -22,7 +22,7 @@ test('the learner Worker forwards public lesson reads and video ranges only', as
   }), env);
   assert.equal(response, upstream);
   const [[url, options]] = transport.mock.calls.map(call => call.arguments);
-  assert.equal(url, 'https://lesson-studio-learner-origin.raghav56.tech' + asset);
+  assert.equal(url, 'https://mentora-learner-origin.shadowmoon.tech' + asset);
   assert.equal(options.headers.get('Range'), 'bytes=2-3');
   assert.equal(options.headers.get('X-Lesson-Origin-Key'), 'worker-key');
   assert.equal(options.headers.get('Authorization'), null);

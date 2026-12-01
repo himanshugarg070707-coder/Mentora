@@ -10,7 +10,7 @@
 
 ## Examples
 
-The plant-growth demo asks where a seedling's new material comes from. The trace and film keep the same carbon atom visible through carbon dioxide, sugar, and cellulose. The mass comparison gives the learner a reason to look past the fresh weights. They then design a controlled test and explain how the same carbon principle applies underwater. Each activity asks for a different kind of reasoning. [Plant-growth demo](https://lesson-studio.raghav56.tech/demo)
+The plant-growth demo asks where a seedling's new material comes from. The trace and film keep the same carbon atom visible through carbon dioxide, sugar, and cellulose. The mass comparison gives the learner a reason to look past the fresh weights. They then design a controlled test and explain how the same carbon principle applies underwater. Each activity asks for a different kind of reasoning. [Plant-growth demo](https://mentora.shadowmoon.tech/demo)
 
 The calculator workbench keeps editable rules beside actual and expected results. The photograph lesson puts two primary-source scans beside each other and asks for a caption with claims the learner can support. [Demo lesson coverage](../docs/demo-coverage.md)
 
