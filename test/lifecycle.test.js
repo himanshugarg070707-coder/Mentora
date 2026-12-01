@@ -164,7 +164,7 @@ test('the team pilot shares five Terra or Luna requests and requires a manual re
   await inspect(denied.id, lesson => lesson.status === 'ready');
 });
 
-test('Studio renders Mermaid diagrams and highlights creator code blocks', async t => {
+test('Mentora renders Mermaid diagrams and highlights creator code blocks', async t => {
   const source = 'flowchart TD\nA[Leaf] --> B[Cellulose]';
   const { request, op, inspect } = await fixture(t, {
     agent: { mode: 't3', fileTasks: true, async respond() {

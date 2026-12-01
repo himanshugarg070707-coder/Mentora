@@ -80,14 +80,14 @@ export class RequestError extends Error {
 }
 
 export function errorMessage(error: unknown) {
-  return error instanceof Error ? error.message : 'Studio could not complete that request.';
+  return error instanceof Error ? error.message : 'Mentora could not complete that request.';
 }
 
 export async function checkResponse(response: Response) {
   if (!response.ok) {
     const payload: unknown = await response.json().catch(() => null);
     const details = z.object({ error: z.string() }).safeParse(payload);
-    throw new RequestError(details.success ? details.data.error : 'Studio could not complete that request.', response.status);
+    throw new RequestError(details.success ? details.data.error : 'Mentora could not complete that request.', response.status);
   }
   return response;
 }
@@ -96,7 +96,7 @@ async function decode<S extends z.ZodType>(response: Response, schema: S): Promi
   await checkResponse(response);
   const payload: unknown = await response.json();
   const result = schema.safeParse(payload);
-  if (!result.success) throw new Error('Studio returned an unreadable response.');
+  if (!result.success) throw new Error('Mentora returned an unreadable response.');
   return result.data;
 }
 

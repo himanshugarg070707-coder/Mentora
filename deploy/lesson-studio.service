@@ -1,5 +1,5 @@
 [Unit]
-Description=Lesson Studio creator and lesson server
+Description=Mentora creator and lesson server
 After=network.target
 
 [Service]

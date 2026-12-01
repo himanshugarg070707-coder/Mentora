@@ -51,7 +51,7 @@ const actions = {
     result: 'Lesson restored as a draft.',
   },
   deleteFromTrash: {
-    label: 'Delete permanently', message: 'This permanently removes the Studio copy of the lesson, including its conversation, sources, revisions, and hosted media. Manage external GitHub and T3 copies separately.',
+    label: 'Delete permanently', message: 'This permanently removes the Mentora copy of the lesson, including its conversation, sources, revisions, and hosted media. Manage external GitHub and T3 copies separately.',
     result: 'Lesson permanently deleted.', danger: true,
   },
 };

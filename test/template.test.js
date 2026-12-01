@@ -31,7 +31,7 @@ test('new lesson repos start on main with the template and an editable site', as
   assert.match(profiles, /npm run tools -- equations/);
   assert.match(profiles, /npm run tools -- geometry/);
 
-  const page = '<!doctype html><html><head><title>My lesson</title></head><body><img src="./lesson-studio.png" alt="Lesson Studio"></body></html>';
+  const page = '<!doctype html><html><head><title>My lesson</title></head><body><img src="./lesson-studio.png" alt="Mentora"></body></html>';
   const index = join(address, 'site/index.html');
   await writeFile(index, page);
   await projects.forLesson(lesson);

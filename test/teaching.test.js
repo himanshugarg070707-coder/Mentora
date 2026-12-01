@@ -153,10 +153,10 @@ if (args[1] === 'show') {
   const afterNativeTurn = (await readFile(log, 'utf8')).trim().split('\n').map(line => JSON.parse(line));
   assert.equal(afterNativeTurn.filter(call => call.args[1] === 'send').length, 3);
 
-  await assert.rejects(agent.respond('followup', lesson, record, bind), /before Studio could confirm/);
+  await assert.rejects(agent.respond('followup', lesson, record, bind), /before Mentora could confirm/);
   assert.equal(lesson.runId, 'task-2-followup-4');
   await assert.rejects(agent.respond('followup', lesson, record, bind, undefined, { retry: true }),
-    /before Studio could confirm/);
+    /before Mentora could confirm/);
   const afterUnconfirmed = (await readFile(log, 'utf8')).trim().split('\n').map(line => JSON.parse(line));
   assert.equal(afterUnconfirmed.filter(call => call.args[1] === 'send').length, 4);
 

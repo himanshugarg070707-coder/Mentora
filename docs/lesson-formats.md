@@ -4,7 +4,7 @@ Choose a form for the thing the learner needs to notice or do. Start with one ac
 
 ## Constraints today
 
-Studio generates self-contained HTML with CSS, JavaScript, embedded graphics, native controls, and optional revision-backed media. It provides local tools for diagrams, equations, charts, geometry, maps, simulations, and editors. The learner sandbox restricts network requests, form submissions, and external assets. [Lesson task](../prompts/lesson-task.md) · [Server policy](../server.js)
+Mentora generates self-contained HTML with CSS, JavaScript, embedded graphics, native controls, and optional revision-backed media. It provides local tools for diagrams, equations, charts, geometry, maps, simulations, and editors. The learner sandbox restricts network requests, form submissions, and external assets. [Lesson task](../prompts/lesson-task.md) · [Server policy](../server.js)
 
 The static versions below keep choices and feedback in memory for the current page. Durable progress, instructor review, shared work, and adaptation across visits need a separate learner workflow. Recording and external embeds also need their own capability checks.
 

@@ -39,7 +39,7 @@ export function LessonSetup({ dialog, workspace, config, attach, locked, spoken,
   const repositoryUrl = safeUrl(repo?.url);
   const sourceState = repo?.status === 'failed' ? repo.message
     : repo?.status === 'syncing' ? 'Syncing to the private GitHub repository…'
-    : lesson?.sources.length ? (repo?.status === 'synced' ? 'Saved in the private GitHub repository.' : 'Saved privately in Studio.') : '';
+    : lesson?.sources.length ? (repo?.status === 'synced' ? 'Saved in the private GitHub repository.' : 'Saved privately in Mentora.') : '';
   return <dialog ref={dialog} className="panel" aria-labelledby="setup-title">
     <div className="panel-heading">
       <h2 id="setup-title">Lesson setup</h2>
