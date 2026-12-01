@@ -40,7 +40,7 @@ function AssistantMessage() {
     <article className="message assistant">
       <Brand size={28} />
       <div className="message-body">
-        <span className="sender">Studio</span>
+        <span className="sender">Mentora</span>
         <MessagePrimitive.Parts components={{ Text: AssistantText }} />
       </div>
     </article>
@@ -122,7 +122,7 @@ function Creator({ config, initial }: { config: Config; initial: Lesson | null }
   const quotaUsed = requestsRemaining === 0;
   const sendLabel = discuss ? 'Send question' : latest ? 'Build revision' : config.mode === 'starter' ? 'Send' : 'Build lesson';
   const compactSendLabel = discuss ? 'Ask' : latest ? 'Revise' : config.mode === 'starter' ? 'Send' : 'Build';
-  const placeholder = discuss ? 'Ask about this lesson…' : lesson?.status === 'question' ? 'Reply to Studio…'
+  const placeholder = discuss ? 'Ask about this lesson…' : lesson?.status === 'question' ? 'Reply to Mentora…'
     : latest ? 'Describe what should change…' : 'Describe the lesson you want to make…';
 
   const runtime = useExternalStoreRuntime({
@@ -185,7 +185,7 @@ function Creator({ config, initial }: { config: Config; initial: Lesson | null }
   const latestSource = lesson?.sources.at(-1)?.name;
   const modelChoices = config.models.length > 1;
   const status = lesson?.status;
-  const activity = workspace.reconnecting ? 'Reconnecting to Studio'
+  const activity = workspace.reconnecting ? 'Reconnecting to Mentora'
     : waiting ? (lesson?.repository?.status === 'syncing' ? 'Syncing private sources' : statuses[status ?? 'new'])
     : acting ? 'Saving changes'
     : status === 'planned' ? 'Plan ready'
@@ -198,8 +198,8 @@ function Creator({ config, initial }: { config: Config; initial: Lesson | null }
 
   return <div className="studio-shell">
     <header className="studio-header">
-      <a className="wordmark" href="/"><Brand /><span>Lesson Studio</span></a>
-      <nav className="studio-nav" aria-label="Studio">
+      <a className="wordmark" href="/"><Brand /><span>Mentora</span></a>
+      <nav className="studio-nav" aria-label="Mentora">
         <a href={pilot ? (config.account ? '/library' : '/demos') : '/admin'} className="nav-link">
           <BookOpen size={17} aria-hidden="true" />
           <span>{pilot ? (config.account ? 'My lessons' : 'Demo lessons') : 'Lesson library'}</span></a>
@@ -266,7 +266,7 @@ function Creator({ config, initial }: { config: Config; initial: Lesson | null }
               {lesson?.status === 'planned' && <button className="primary-button" type="button" disabled={locked || quotaUsed}
                 onClick={() => void workspace.run('build', { autoPublish: workspace.autoPublish })}>Build lesson</button>}
             </div>}
-            {audio.map(url => <audio className="voice-reply" key={url} src={url} controls aria-label="Play Studio reply" />)}
+            {audio.map(url => <audio className="voice-reply" key={url} src={url} controls aria-label="Play Mentora reply" />)}
             {dictating && <VoiceCapture state={recorder.state} finish={recorder.finish}
               subject={discuss ? 'teaching question' : latest ? 'revision notes' : 'lesson brief'} cancel={() => {
               recorder.cancel();
@@ -371,14 +371,14 @@ function Creator({ config, initial }: { config: Config; initial: Lesson | null }
 }
 
 const mount = document.getElementById('creator');
-if (!mount) throw new Error('Studio mount point is missing.');
+if (!mount) throw new Error('Mentora mount point is missing.');
 const root = createRoot(mount);
 try {
   const [config, initial] = await Promise.all([getConfig(), openLesson()]);
   root.render(<Creator config={config} initial={initial} />);
 } catch (error) {
   root.render(<main className="boot">
-    <h1>Studio could not open</h1>
+    <h1>Mentora could not open</h1>
     <p>{errorMessage(error)}</p>
     <a href={location.href}>Try again</a> · <a href="/admin">Lesson library</a>
   </main>);

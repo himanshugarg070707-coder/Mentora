@@ -273,8 +273,8 @@ export function createApp({ filename, pilot = process.env.STUDIO_TEAM_PILOT === 
           (parts[0] === 'preview' && parts.length === 3))) {
           return redirect(res, { location: '/sign-in?next=' + encodeURIComponent(pathname + url.search) });
         }
-        if (accounts) return json(res, 401, { error: 'Sign in to Lesson Studio.' });
-        return send(res, 401, 'text/plain', 'Creator access requires a key.', { 'WWW-Authenticate': 'Basic realm="Lesson Studio"' });
+        if (accounts) return json(res, 401, { error: 'Sign in to Mentora.' });
+        return send(res, 401, 'text/plain', 'Creator access requires a key.', { 'WWW-Authenticate': 'Basic realm="Mentora"' });
       }
       const limited = restrictedActor(actor);
       if (limited && (parts[0] === 'sources' || pathname === '/mcp' || pathname === '/admin' ||
@@ -290,7 +290,7 @@ export function createApp({ filename, pilot = process.env.STUDIO_TEAM_PILOT === 
         let contents;
         try { contents = readFileSync(new URL(file, import.meta.url)); }
         catch (error) {
-          if (error.code === 'ENOENT' && pathname === '/') throw new InputError('Build the Studio creator with npm run build.', 503);
+          if (error.code === 'ENOENT' && pathname === '/') throw new InputError('Build the Mentora creator with npm run build.', 503);
           throw error;
         }
         return send(res, 200, mime, contents, policy);
@@ -403,5 +403,5 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   const dir = resolve(process.env.STUDIO_DATA || '.lesson-studio');
   mkdirSync(dir, { recursive: true, mode: 0o700 });
   const { server } = createApp({ filename: join(dir, 'studio.sqlite') });
-  server.listen(Number(process.env.PORT || 4310), host, () => console.log(`Lesson Studio is listening on ${host}:${server.address().port}`));
+  server.listen(Number(process.env.PORT || 4310), host, () => console.log(`Mentora is listening on ${host}:${server.address().port}`));
 }
