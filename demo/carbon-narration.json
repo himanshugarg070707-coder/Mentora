@@ -1,0 +1,32 @@
+{
+  "engine": "kokoro",
+  "voice": "bf_emma",
+  "quality": "narration",
+  "speed": 0.95,
+  "beats": [
+    {
+      "id": "air",
+      "text": "A leaf takes in carbon dioxide from the air.",
+      "action": "Follow the highlighted carbon atom into the leaf.",
+      "cue_seconds": 0.35
+    },
+    {
+      "id": "sugar",
+      "text": "With water and light energy, it makes sugars.",
+      "action": "Show the same atom as part of a sugar molecule.",
+      "cue_seconds": 0.35
+    },
+    {
+      "id": "tissue",
+      "text": "The plant uses some of those sugars to build dry matter, including cellulose in stems and leaves.",
+      "action": "Follow the atom into a cellulose chain in a cell wall.",
+      "cue_seconds": 0.45
+    },
+    {
+      "id": "recall",
+      "text": "The carbon in that new material came from the air.",
+      "action": "Show the complete path from air to tissue.",
+      "cue_seconds": 0.4
+    }
+  ]
+}

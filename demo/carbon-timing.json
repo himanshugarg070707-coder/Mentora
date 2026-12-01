@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "duration_seconds": 16.985,
+  "beats": [
+    {
+      "id": "air",
+      "text": "A leaf takes in carbon dioxide from the air.",
+      "action": "Follow the highlighted carbon atom into the leaf.",
+      "cue_seconds": 0.35,
+      "frames": 78000,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width_bytes": 2,
+      "duration_seconds": 3.25,
+      "sha256": "d85394afa6a906ff96fedba63b94fa5f963050454677a46c2472f42a93c0d0ba",
+      "clip": "narration/air-0688ceeda681.wav",
+      "start_seconds": 0.0,
+      "end_seconds": 3.25,
+      "action_seconds": 0.35
+    },
+    {
+      "id": "sugar",
+      "text": "With water and light energy, it makes sugars.",
+      "action": "Show the same atom as part of a sugar molecule.",
+      "cue_seconds": 0.35,
+      "frames": 75840,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width_bytes": 2,
+      "duration_seconds": 3.16,
+      "sha256": "e5e127dc884e94bb2ca4d75d5a5e50dd4f5e135e347fe609061b48a718b4d505",
+      "clip": "narration/sugar-90e8c4efc286.wav",
+      "start_seconds": 3.55,
+      "end_seconds": 6.71,
+      "action_seconds": 3.9
+    },
+    {
+      "id": "tissue",
+      "text": "The plant uses some of those sugars to build dry matter, including cellulose in stems and leaves.",
+      "action": "Follow the atom into a cellulose chain in a cell wall.",
+      "cue_seconds": 0.45,
+      "frames": 147600,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width_bytes": 2,
+      "duration_seconds": 6.15,
+      "sha256": "13dbb48c1ec99bf3ee23e83c1035ac8001ba794dd3ee6bb827f0225565390ea8",
+      "clip": "narration/tissue-44865e64b8c5.wav",
+      "start_seconds": 7.01,
+      "end_seconds": 13.16,
+      "action_seconds": 7.46
+    },
+    {
+      "id": "recall",
+      "text": "The carbon in that new material came from the air.",
+      "action": "Show the complete path from air to tissue.",
+      "cue_seconds": 0.4,
+      "frames": 77400,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width_bytes": 2,
+      "duration_seconds": 3.225,
+      "sha256": "f2b2b3c9a4ba16c11ee72fc234406233019da857c2e0deb505507ff9a94e39b5",
+      "clip": "narration/recall-d871c40787bc.wav",
+      "start_seconds": 13.46,
+      "end_seconds": 16.685000000000002,
+      "action_seconds": 13.860000000000001
+    }
+  ]
+}

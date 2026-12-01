@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>The calculator that says 20 | Lesson Studio</title>
+  <link rel="icon" href="/demo/mark.png" type="image/png">
+  <link rel="stylesheet" href="/demo/shared.css">
+  <link rel="stylesheet" href="/demo/calculator/style.css">
+  <script type="module" src="/demo/calculator/workbench.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to lesson</a>
+  <header class="top wrap">
+    <a href="/demos"><img src="/demo/mark.png" alt="" width="30" height="30">Lesson Studio demos</a>
+    <span>Programming · 15 minutes</span>
+  </header>
+  <main id="main" class="wrap">
+    <header class="intro">
+      <div>
+        <h1>The calculator that says <em>20</em></h1>
+        <p>Multiplication should come first in <code>2 + 3 * 4</code>. This calculator adds first. Find the rule that caused the bug, edit it, and make the tests pass.</p>
+        <a class="primary" href="#workbench">Open the workbench</a>
+      </div>
+      <figure class="receipt">
+        <figcaption>Failing test</figcaption>
+        <code>2 + 3 * 4</code>
+        <div><span>Actual <b>20</b></span><span>Expected <b>14</b></span></div>
+      </figure>
+    </header>
+    <nav class="route" aria-label="Lesson sections and suggested times">
+      <a href="#reproduce">Reproduce <span>2 min</span></a>
+      <a href="#grouping">Read the grouping <span>3 min</span></a>
+      <a href="#workbench">Repair and test <span>6 min</span></a>
+      <a href="#transfer">Try a new case <span>4 min</span></a>
+    </nav>
+
+    <section id="reproduce" class="lesson-step">
+      <h2>Reproduce the bug</h2>
+      <div class="split">
+        <p>Test a case with two different operators. Working left to right gives <code>(2 + 3) * 4</code>, or <strong>20</strong>. Standard precedence groups the multiplication first, so <code>2 + (3 * 4)</code> gives <strong>14</strong>.</p>
+        <aside>Parentheses specify what belongs together. Predict what this same calculator should return for <code>(2 + 3) * 4</code>. That case becomes a test for the repair.</aside>
+      </div>
+    </section>
+
+    <section id="grouping" class="lesson-step">
+      <h2>Read the grouping</h2>
+      <div class="split">
+        <p>The parser turns the expression into a tree. Each operator joins two branches. Evaluate the branches before applying the operator that joins them. The root is the last operation.</p>
+        <div class="example" aria-label="Worked grouping comparison">
+          <p><span>Buggy</span><code>(2 + 3) * 4</code><b>5 × 4 = 20</b></p>
+          <p><span>Fixed</span><code>2 + (3 * 4)</code><b>2 + 12 = 14</b></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="workbench" class="lesson-step">
+      <h2>Repair and test</h2>
+      <p class="setup">The rule file gives each operator a rank. A higher rank binds first. Operators tied in rank group left to right. Run the current tests, then change the file and run them again.</p>
+      <div class="workbench">
+        <div class="inputs">
+          <label for="expression">Expression</label>
+          <input id="expression" type="text" value="2 + 3 * 4" maxlength="160" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="grammar">
+          <p id="grammar" class="muted">Use whole numbers, <code>+ - * /</code>, and parentheses.</p>
+          <label for="rules">Operator rules</label>
+          <textarea id="rules" rows="5" maxlength="200" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="rule-format">+ = 10
+- = 10
+* = 10
+/ = 10</textarea>
+          <p id="rule-format" class="muted">Enter one rank from 1 to 99 per line. Use <code>* = 20</code> to give multiplication rank 20.</p>
+          <div class="actions" data-workbench-actions hidden>
+            <button type="button" class="primary" data-run>Run tests</button>
+            <button type="button" data-reset>Reset workshop</button>
+          </div>
+        </div>
+        <div class="results">
+          <div class="console">
+            <h3>Expression result</h3>
+            <p class="output" data-output role="status" tabindex="-1">20</p>
+            <div class="diagnostic" data-diagnostic hidden>
+              <pre data-error-context></pre>
+              <button type="button" data-jump-error>Go to error</button>
+            </div>
+            <p class="token-line" data-tokens aria-label="Expression tokens"></p>
+            <details open>
+              <summary>Computed branches</summary>
+              <div data-tree><p><code>2 + 3</code> gives 5. The root multiplies 5 by 4.</p></div>
+            </details>
+          </div>
+          <details class="test-cases" open>
+            <summary>Test results <span data-test-tally role="status"></span></summary>
+            <table>
+              <thead><tr><th scope="col">Expression</th><th scope="col">Expected</th><th scope="col">Actual</th><th scope="col">Result</th></tr></thead>
+              <tbody data-cases>
+                <tr><th scope="row"><code>2 + 3 * 4</code></th><td>14</td><td>20</td><td data-result="fail">Fail</td></tr>
+                <tr><th scope="row"><code>(2 + 3) * 4</code></th><td>20</td><td>20</td><td data-result="pass">Pass</td></tr>
+                <tr><th scope="row"><code>10 - 3 - 2</code></th><td>5</td><td>5</td><td data-result="pass">Pass</td></tr>
+                <tr><th scope="row"><code>12 - 6 / 3</code></th><td>10</td><td>2</td><td data-result="fail">Fail</td></tr>
+                <tr><th scope="row"><code>12 / 3 * 2</code></th><td>8</td><td>8</td><td data-result="pass">Pass</td></tr>
+                <tr><th scope="row"><code>18 - 6 + 2</code></th><td>14</td><td>14</td><td data-result="pass">Pass</td></tr>
+              </tbody>
+            </table>
+          </details>
+        </div>
+      </div>
+      <details class="hint">
+        <summary>Compare with a worked repair</summary>
+        <p>Give <code>*</code> and <code>/</code> rank 20 and leave <code>+</code> and <code>-</code> at 10. Operators on the same tier can still group left to right. The parentheses test makes sure explicit grouping still wins.</p>
+      </details>
+    </section>
+
+    <section id="transfer" class="lesson-step">
+      <h2>Try a new case</h2>
+      <div class="split">
+        <div>
+          <p>Predict the result of <code>18 / (2 + 1) * 2</code>. Say which operation happens first, second, and last. Then try both versions in the workbench.</p>
+          <div class="actions" data-transfer-actions hidden>
+            <button type="button" data-example="18 / (2 + 1) * 2">Run the new case</button>
+            <button type="button" data-example="18 / (2 + ) * 2">Run with a missing number</button>
+          </div>
+        </div>
+        <details>
+          <summary>Check the reasoning</summary>
+          <p>The addition inside parentheses gives 3. The division gives 6. The multiplication gives <strong>12</strong>. The second expression stops at <code>)</code> because <code>+</code> still needs a right operand.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Operator_precedence" rel="noreferrer">Source: MDN operator precedence and associativity</a>
+    <a href="/demos">All demo lessons</a>
+  </footer>
+</body>
+</html>

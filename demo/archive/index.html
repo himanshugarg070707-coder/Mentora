@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>What can a photograph prove? | Lesson Studio</title>
+  <link rel="icon" href="/demo/mark.png" type="image/png">
+  <link rel="stylesheet" href="/demo/shared.css">
+  <link rel="stylesheet" href="/demo/archive/style.css">
+  <script src="/demo/archive/lesson.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to lesson</a>
+  <header class="top wrap">
+    <a href="/demos"><img src="/demo/mark.png" alt="" width="30" height="30">Lesson Studio demos</a>
+    <span>History · 15 minutes</span>
+  </header>
+  <main id="main" class="wrap">
+    <header class="intro">
+      <div>
+        <h1>What can a photograph prove?</h1>
+        <p>You’re writing a museum caption for Dorothea Lange’s <i>Migrant Mother</i>. Start with the photograph. Compare it with another copy of the same exposure, then read what the archive records.</p>
+        <a class="primary" href="#portrait">Examine the photograph</a>
+      </div>
+      <figure id="portrait">
+        <img src="/demo/archive/negative.webp" alt="A woman rests a hand against her face. Two children lean against her with their faces turned away, and a bundled infant rests in her lap." width="821" height="1024" fetchpriority="high">
+        <figcaption>Dorothea Lange, <i>Migrant Mother</i>, 1936. <a href="https://www.loc.gov/item/2017762891/" rel="noreferrer">Library of Congress</a></figcaption>
+      </figure>
+    </header>
+
+    <nav class="route" aria-label="Lesson sections and suggested times">
+      <a href="#observe">Observe <span>3 min</span></a>
+      <a href="#compare">Compare copies <span>4 min</span></a>
+      <a href="#sources">Check the evidence <span>3 min</span></a>
+      <a href="#caption">Write a caption <span>5 min</span></a>
+    </nav>
+
+    <section class="step" id="observe">
+      <h2>Start inside the frame</h2>
+      <div class="editorial-pair">
+        <p>Look at the photograph for a moment. Name two things another visitor could point to. Then name one thing you’re tempted to infer. <a href="#portrait">Return to the photograph</a></p>
+        <details>
+          <summary>Compare with a close reading</summary>
+          <p>You can point to two children with their faces turned away and to the woman’s hand resting on her face. “She was worried about tomorrow” is an interpretation. The camera recorded her posture and expression, which give clues about her thoughts.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="step" id="compare">
+      <div class="compare-head">
+        <div>
+          <h2>Compare two copies</h2>
+          <p>These are scans of an early file print and the retouched negative. Look at the lower-right edge of the photograph. What changed?</p>
+        </div>
+        <div class="view-buttons" role="group" aria-label="Choose an image view" data-views hidden>
+          <button type="button" data-view="full" aria-pressed="true">Full copies</button>
+          <button type="button" data-view="detail" aria-pressed="false">Corner detail</button>
+        </div>
+      </div>
+      <div class="contact-pair" data-copy-view>
+        <figure>
+          <div class="plate">
+            <img data-plate="full" src="/demo/archive/file-print.webp" width="844" height="1024" loading="lazy" alt="Early file print of the portrait mounted on a card. The card includes a printed caption and handwritten markings.">
+            <img data-plate="detail" src="/demo/archive/file-detail.webp" width="368" height="352" loading="lazy" alt="Detail of the early print, showing a thumb around the pole at the lower-right edge." hidden>
+          </div>
+          <figcaption><strong>Early file print</strong><a href="https://www.loc.gov/resource/ppmsca.12883/" rel="noreferrer">PPMSCA 12883</a></figcaption>
+        </figure>
+        <figure>
+          <div class="plate">
+            <img data-plate="full" src="/demo/archive/negative.webp" width="821" height="1024" loading="lazy" alt="Scan of the negative showing the same pose and composition, with a narrower border.">
+            <img data-plate="detail" src="/demo/archive/negative-detail.webp" width="368" height="352" loading="lazy" alt="Detail of the negative, showing the pole and a faint smudge where the thumb was erased." hidden>
+          </div>
+          <figcaption><strong>Retouched negative</strong><a href="https://www.loc.gov/resource/fsa.8b29516/" rel="noreferrer">LC-USF34-009058-C</a></figcaption>
+        </figure>
+      </div>
+      <p class="view-status" data-view-status role="status"></p>
+      <details class="revealed">
+        <summary>Read the archive’s explanation</summary>
+        <p>The Library of Congress says the negative was retouched in the 1930s to erase the thumb holding a tent pole. A faint mark remains. The earlier print makes the change visible. The record says when the negative was altered. Use the paired images to check what the alteration changed in the frame. <a href="https://www.loc.gov/item/2017762891/" rel="noreferrer">Catalog notes</a></p>
+      </details>
+    </section>
+
+    <section class="step" id="sources">
+      <h2>Match the claim to its evidence</h2>
+      <div class="sources-layout">
+        <div class="caption-card">
+          <p class="source-label">Archive caption card</p>
+          <blockquote>“Destitute pea pickers in California. Mother of seven children. Age thirty-two. Nipomo, California”</blockquote>
+          <p>The Library of Congress dates the photograph to 1936 and identifies the woman as Florence Thompson. The historical caption and the later catalog description are separate sources. <a href="https://www.loc.gov/item/2017762891/" rel="noreferrer">Full record</a></p>
+        </div>
+        <div data-evidence>
+          <p>Choose the strongest support you have for each claim.</p>
+          <div class="claim" data-correct="image" data-feedback="Two faces are turned away from the camera. You can point to that detail in either copy.">
+            <label for="claim-pose">Two children turn their faces away.</label>
+            <select id="claim-pose" aria-describedby="feedback-pose">
+              <option value="">Choose the evidence</option><option value="image">Visible in the image</option><option value="record">Stated in the archive</option><option value="unclear">Uncertain from these sources</option>
+            </select>
+            <p id="feedback-pose" data-feedback-output></p>
+          </div>
+          <div class="claim" data-correct="record" data-feedback="Nipomo is named on the caption card. You cannot identify the town from the frame alone.">
+            <label for="claim-place">The photograph was taken in Nipomo, California.</label>
+            <select id="claim-place" aria-describedby="feedback-place">
+              <option value="">Choose the evidence</option><option value="image">Visible in the image</option><option value="record">Stated in the archive</option><option value="unclear">Uncertain from these sources</option>
+            </select>
+            <p id="feedback-place" data-feedback-output></p>
+          </div>
+          <div class="claim" data-correct="unclear" data-feedback="The frame shows a facial expression. Neither the image nor the caption records Thompson’s thoughts at that moment.">
+            <label for="claim-thought">Thompson was thinking about the next day.</label>
+            <select id="claim-thought" aria-describedby="feedback-thought">
+              <option value="">Choose the evidence</option><option value="image">Visible in the image</option><option value="record">Stated in the archive</option><option value="unclear">Uncertain from these sources</option>
+            </select>
+            <p id="feedback-thought" data-feedback-output></p>
+          </div>
+          <button type="button" class="primary" data-check-evidence hidden>Check the evidence</button>
+          <p class="claim-status" data-evidence-status role="status"></p>
+          <details>
+            <summary>Compare with an evidence key</summary>
+            <p>The pose is visible. The location is recorded. Thompson’s thoughts remain uncertain.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="step" id="caption">
+      <h2>Write the museum caption</h2>
+      <div class="editorial-pair">
+        <div class="caption-brief">
+          <p>Write 35 to 60 words for a visitor seeing the photograph for the first time. Use one visual observation, one fact from the archive, and one sentence that explains what the paired copies show.</p>
+          <ul>
+            <li>Can someone point to the visual detail?</li>
+            <li>Have you named the source of any fact outside the frame?</li>
+            <li>Does your caption say exactly what was changed?</li>
+          </ul>
+        </div>
+        <div class="caption-draft">
+          <label for="draft">Your caption</label>
+          <textarea id="draft" rows="6" aria-describedby="caption-length"></textarea>
+          <p id="caption-length" hidden>0 words</p>
+          <details>
+            <summary>Compare with a model caption</summary>
+            <p>Two children turn away as Florence Thompson rests her hand against her face. The Library of Congress identifies the place as Nipomo, California, and dates the photograph to 1936. Its earlier file print still shows a thumb near the tent pole, which was later erased from the negative.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <p>Photographs from the Library of Congress FSA/OWI collection, no known restrictions. <a href="https://www.loc.gov/item/2017762891/?fo=json" rel="noreferrer">Collection record and rights</a></p>
+    <a href="/demos">All demo lessons</a>
+  </footer>
+</body>
+</html>

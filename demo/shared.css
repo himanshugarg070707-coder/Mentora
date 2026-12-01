@@ -1,0 +1,75 @@
+@font-face {
+  font-family: Manrope;
+  src: url("/demo/fonts/manrope.woff2") format("woff2");
+  font-weight: 400 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Fraunces;
+  src: url("/demo/fonts/fraunces.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+
+:root {
+  --bg: #f7f6f0;
+  --ink: #282920;
+  --muted: #55564c;
+  --line: #cecdc1;
+  --focus: #785515;
+  --serif: Fraunces, Georgia, serif;
+  --mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
+  background: var(--bg);
+  color: var(--ink);
+  font: 1rem/1.6 Manrope, system-ui, sans-serif;
+  scroll-behavior: smooth;
+}
+
+* { box-sizing: border-box; }
+body, h1, h2, h3, p, figure { margin: 0; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-underline-offset: .18em; }
+button, textarea, input, select { color: inherit; font: inherit; }
+button, summary { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+[hidden] { display: none !important; }
+.wrap { width: min(74rem, calc(100% - clamp(2rem, 9vw, 8rem))); margin-inline: auto; }
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: .65rem 1rem;
+  flex-wrap: wrap;
+  min-height: 4.25rem;
+  padding-block: .65rem;
+  border-bottom: 1px solid var(--line);
+  font-size: .85rem;
+  font-weight: 750;
+}
+.top a { display: inline-flex; gap: .55rem; align-items: center; text-decoration: none; }
+.top a:hover { text-decoration: underline; }
+.top img { border-radius: .45rem; }
+.top > span { color: var(--muted); }
+.skip {
+  position: fixed;
+  inset: .6rem auto auto .6rem;
+  z-index: 2;
+  padding: .5rem .8rem;
+  background: var(--bg);
+  clip-path: inset(50%);
+}
+.skip:focus { clip-path: none; }
+.footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .75rem 1.5rem;
+  padding-block: 1.4rem 2.5rem;
+  border-top: 1px solid var(--line);
+  font-size: .83rem;
+  color: var(--muted);
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { scroll-behavior: auto; }
+}

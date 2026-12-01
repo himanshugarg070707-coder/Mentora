@@ -1,0 +1,19 @@
+lesson-studio-learner-origin.raghav56.tech {
+    import certbot-wildcard
+
+    @published {
+        method GET HEAD
+        path /l/*
+    }
+
+    handle @published {
+        reverse_proxy 127.0.0.1:4311 {
+            header_up Host lessons.lesson-studio.raghav56.tech
+            header_up -Authorization
+        }
+    }
+
+    handle {
+        respond 404
+    }
+}

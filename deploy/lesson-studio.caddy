@@ -1,0 +1,5 @@
+lesson-studio.raghav56.tech {
+    import certbot-wildcard
+
+    reverse_proxy 127.0.0.1:4311
+}

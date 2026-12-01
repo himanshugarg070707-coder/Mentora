@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lesson library · Lesson Studio</title>
+  <link rel="icon" type="image/png" href="/lesson-studio.png">
+  <link rel="stylesheet" href="/studio.css">
+  <link rel="stylesheet" href="/admin.css">
+  <script type="module" src="/admin.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <a href="/" class="wordmark"><img src="/lesson-studio.png" width="36" height="36" alt="">Lesson Studio</a>
+  <a href="/">Back to creator</a>
+</header>
+<main class="library">
+  <div class="library-heading">
+    <h1>Lesson library</h1>
+    <a class="new-lesson" href="/?new=1">New lesson</a>
+  </div>
+  <section aria-label="Saved lessons">
+    <div class="library-controls">
+      <label>Search lessons
+        <input id="search" type="search" placeholder="Filter by title">
+      </label>
+      <label id="status-filter">Status
+        <select id="filter">
+          <option value="all">All lessons</option>
+          <option value="live">Live</option>
+          <option value="drafts">With drafts</option>
+          <option value="working">In progress</option>
+          <option value="attention">Needs attention</option>
+        </select>
+      </label>
+      <button id="refresh" class="secondary" type="button">Refresh</button>
+      <button id="trash" class="secondary" type="button" aria-pressed="false">Trash</button>
+    </div>
+    <p id="summary" class="library-summary" role="status">Loading lessons…</p>
+    <p id="action-result" role="status" hidden></p>
+    <ul id="lessons" class="lesson-list"></ul>
+    <p id="load-error" role="alert" hidden></p>
+  </section>
+  <details id="team-accounts" hidden>
+    <summary>Team access and quota</summary>
+    <p id="team-quota"></p>
+    <button id="team-refill" class="secondary" type="button">Add five requests</button>
+    <form id="team-invite">
+      <label>Invite by email <input name="email" type="email" maxlength="320" required></label>
+      <button class="secondary" type="submit">Create invitation</button>
+    </form>
+    <p id="team-result" role="status"></p>
+    <h2>Accounts and invitations</h2>
+    <ul id="team-roster"></ul>
+    <h2>Recent quota activity</h2>
+    <ul id="team-activity"></ul>
+  </details>
+</main>
+<dialog id="confirm-action" aria-labelledby="confirm-title" aria-describedby="confirm-description">
+  <form method="dialog">
+    <h2 id="confirm-title"></h2>
+    <p id="confirm-description"></p>
+    <div class="actions">
+      <button value="cancel" class="secondary" autofocus>Cancel</button>
+      <button id="confirm-submit" value="confirm"></button>
+    </div>
+  </form>
+</dialog>
+<template id="lesson-row">
+  <li class="lesson-row">
+    <div class="lesson-description">
+      <a class="lesson-title" data-creator data-focus-key="creator"></a>
+      <span class="lesson-title" data-trashed-title hidden></span>
+      <p class="lesson-facts"></p>
+    </div>
+    <div class="lesson-state">
+      <div class="lesson-tags"></div>
+      <time hidden></time>
+    </div>
+    <div class="lesson-links">
+      <a data-preview data-focus-key="preview" target="_blank" rel="noopener" hidden>Preview</a>
+      <a data-live data-focus-key="live" target="_blank" rel="noopener" hidden>Live page</a>
+      <a data-repository data-focus-key="repository" target="_blank" rel="noopener" hidden>GitHub</a>
+      <details class="lesson-menu">
+        <summary data-focus-key="manage">Manage</summary>
+        <div class="actions" data-lesson-actions></div>
+      </details>
+    </div>
+  </li>
+</template>
+</body>
+</html>

@@ -1,0 +1,42 @@
+{
+  "name": "lesson-studio",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "build": "node scripts/build-lesson-tools.mjs && vite build",
+    "typecheck": "tsc --noEmit",
+    "prestart": "npm run build",
+    "pretest": "npm run build",
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@assistant-ui/react": "0.15.38",
+    "@openauthjs/openauth": "0.4.3",
+    "lucide-react": "1.81.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-markdown": "10.1.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@observablehq/plot": "0.6.19",
+    "@shikijs/core": "4.6.0",
+    "@shikijs/engine-javascript": "4.6.0",
+    "@shikijs/langs": "4.6.0",
+    "@shikijs/themes": "4.6.0",
+    "@types/node": "22.20.7",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "katex": "0.19.1",
+    "parse5": "8.1.1",
+    "typescript": "7.0.2",
+    "vite": "8.4.0"
+  },
+  "workspaces": [
+    "templates/lesson"
+  ]
+}

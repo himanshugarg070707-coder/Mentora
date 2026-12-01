@@ -1,0 +1,3 @@
+[submodule "templates/lesson"]
+	path = templates/lesson
+	url = https://github.com/Raghav-56/lesson-studio-template.git

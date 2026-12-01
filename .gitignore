@@ -1,0 +1,7 @@
+.env*
+.lesson-studio/
+__pycache__/
+media/
+skill-outputs/
+node_modules/
+dist/

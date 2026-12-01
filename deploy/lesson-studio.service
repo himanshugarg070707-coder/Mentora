@@ -1,0 +1,16 @@
+[Unit]
+Description=Lesson Studio creator and lesson server
+After=network.target
+
+[Service]
+WorkingDirectory=%h/.local/share/lesson-studio/app
+EnvironmentFile=%h/.config/lesson-studio/server.env
+Environment=STUDIO_HOST=127.0.0.1
+Environment=PORT=4311
+Environment=T3_BIN=%h/.local/bin/t3
+ExecStart=/usr/bin/node server.js
+Restart=on-failure
+UMask=0077
+
+[Install]
+WantedBy=default.target

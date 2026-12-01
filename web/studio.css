@@ -1,0 +1,18 @@
+:root{font:1rem/1.5 system-ui,sans-serif;color:#142944;background:#eaf0f8;--ink:#142944;--muted:#4c607c;--line:#b5c3d8;--paper:#fff;--accent:#254988}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0}
+a{color:var(--accent);text-underline-offset:.2em}
+button,select,input{font:inherit}
+button{cursor:pointer;padding:.58rem .9rem;border:1px solid var(--accent);border-radius:.35rem;background:var(--accent);color:#fff}
+button:disabled{opacity:.63;cursor:default}
+.secondary{background:var(--paper);color:var(--accent);border-color:var(--line)}
+:focus-visible{outline:3px solid #3566ba;outline-offset:3px}
+.masthead{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem clamp(1rem,5vw,4rem);border-bottom:1px solid var(--line)}
+.wordmark{display:inline-flex;align-items:center;gap:.6rem;font-family:Georgia,serif;font-size:1.45rem;color:var(--ink);text-decoration:none}
+main{padding:clamp(1.25rem,5vw,4rem);margin:auto}
+h1,h2{font:normal 2rem/1.12 Georgia,serif;margin:0}
+h1{font-size:clamp(2.75rem,6vw,4.4rem);letter-spacing:-.035em}
+h2{font-size:1.25rem}
+summary{cursor:pointer;font-weight:650}
+.actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}

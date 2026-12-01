@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>How plants build mass | Lesson Studio</title>
+  <link rel="icon" href="/demo/mark.png" type="image/png">
+  <link rel="preload" href="/demo/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/demo/lesson.css">
+  <script src="/demo/lesson.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to lesson</a>
+  <header class="site-header">
+    <div class="wrap topbar">
+      <a class="brand" href="/demos"><img src="/demo/mark.png" alt="" width="31" height="31">Lesson Studio demos</a>
+      <a class="route-link" href="#lesson-route">Lesson route</a>
+      <a class="studio-link" href="/">Open Studio <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="duration"><span aria-hidden="true"></span> 15-minute lesson</p>
+          <h1>How plants<br class="hero-break"> build mass</h1>
+          <p class="lede">A seedling grows into a plant. Follow a carbon atom, weigh the evidence, and design a test of where the new material comes from.</p>
+          <div class="hero-actions">
+            <a class="primary" href="#predict">Make a prediction <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="#film"><span class="play-icon" aria-hidden="true"></span> Watch the film</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="/demo/leaves.webp" alt="" width="1120" height="1190" fetchpriority="high">
+          <div class="hero-orbit" aria-hidden="true"><span><b>CO<sub>2</sub></b></span></div>
+          <figcaption><span class="swatch"></span> CO₂ is short for carbon dioxide.</figcaption>
+        </figure>
+      </header>
+
+      <nav class="lesson-route" id="lesson-route" aria-label="Lesson sections and suggested times">
+        <ol>
+          <li><a href="#predict"><span>Predict</span><span>1 min</span></a></li>
+          <li><a href="#trace"><span>Trace carbon</span><span>3 min</span></a></li>
+          <li><a href="#film"><span>Watch or listen</span><span>2 min</span></a></li>
+          <li><a href="#measure"><span>Weigh the evidence</span><span>4 min</span></a></li>
+          <li><a href="#experiment"><span>Design a test</span><span>3 min</span></a></li>
+          <li><a href="#test"><span>Apply it</span><span>2 min</span></a></li>
+        </ol>
+      </nav>
+
+      <section class="prediction block" id="predict" aria-labelledby="predict-title">
+        <div class="section-head">
+          <span class="section-number" aria-hidden="true">01</span>
+          <h2 id="predict-title">Make a prediction</h2>
+        </div>
+        <div>
+          <h3>What supplies most of the carbon in a plant's new dry stem?</h3>
+          <div class="answers prediction-options" role="group" aria-label="Choose a source of carbon" data-question>
+            <button type="button" aria-pressed="false" data-feedback="Roots absorb minerals. Most of the plant's carbon enters through its leaves as carbon dioxide.">Minerals in the soil</button>
+            <button type="button" aria-pressed="false" data-correct="true" data-feedback="Yes. The plant's carbon comes mainly from carbon dioxide, which leaves take in from the air.">Carbon dioxide in the air</button>
+            <button type="button" aria-pressed="false" data-feedback="Sunlight supplies the energy for photosynthesis. The carbon atoms come from carbon dioxide.">Energy in sunlight</button>
+            <p class="feedback" role="status"></p>
+          </div>
+          <noscript><p>Most of the carbon comes from carbon dioxide in the air.</p></noscript>
+        </div>
+      </section>
+
+      <section class="block trace-section" id="trace" aria-labelledby="trace-title">
+        <div class="section-head">
+          <span class="section-number" aria-hidden="true">02</span>
+          <div><h2 id="trace-title">Follow one carbon atom</h2>
+          <p>The yellow dot marks the same atom at each step.</p></div>
+        </div>
+
+        <div class="lab" data-stage="0">
+          <figure class="lab-visual">
+            <svg viewBox="0 0 740 416" role="img" aria-labelledby="diagram-title diagram-description">
+              <title id="diagram-title">Carbon's path from air to plant tissue</title>
+              <desc id="diagram-description">A marked carbon atom moves from a carbon dioxide molecule into a leaf, then into a long chain of sugar units in a cell wall. Molecules and structures are simplified.</desc>
+              <defs>
+                <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#5f826a" stroke-opacity=".24"/></pattern>
+                <linearGradient id="leaf-paint" x1="0" x2="1" y1="1" y2="0">
+                  <stop stop-color="#4b734b"/><stop offset="1" stop-color="#a7c87a"/>
+                </linearGradient>
+                <g id="unit"><path d="M-20 0 -10-17 10-17 20 0 10 17-10 17Z" fill="#6b8a59" stroke="#c3db9d" stroke-width="2"/></g>
+              </defs>
+              <rect x="1" y="1" width="738" height="414" rx="23" fill="url(#grid)"/>
+              <path class="trace-route" d="M130 208C199 208 214 254 267 246S321 194 363 191C439 181 462 237 523 225S560 217 600 217" fill="none" stroke="#e8c07b" stroke-width="2" stroke-dasharray="4 8"/>
+              <g class="diagram-part part-air">
+                <path d="M78 208H182" stroke="#c4dace" stroke-width="7"/>
+                <circle cx="83" cy="208" r="21" fill="#7fb3ad"/>
+                <circle cx="130" cy="208" r="23" fill="#f6cb7e"/>
+                <circle cx="177" cy="208" r="21" fill="#7fb3ad"/>
+                <text x="83" y="215">O</text><text x="130" y="215" class="dark-letter">C</text><text x="177" y="215">O</text>
+              </g>
+              <g class="diagram-part part-leaf">
+                <path d="M265 247C244 177 275 114 423 99C436 190 403 275 307 284C287 284 273 273 265 247Z" fill="url(#leaf-paint)" stroke="#c3db9d" stroke-width="2"/>
+                <path d="M245 283Q333 226 415 110M293 251Q292 212 308 175M315 236Q354 243 388 217M345 206Q339 174 357 144M369 179Q392 178 414 155" fill="none" stroke="#24492e" stroke-width="3" opacity=".8"/>
+                <ellipse cx="266" cy="245" rx="15" ry="8" fill="#183824" stroke="#d6e5ae" stroke-width="2" transform="rotate(25 266 245)"/>
+                <path d="M279 237Q317 199 349 193" fill="none" stroke="#f7e5ac" stroke-width="2" stroke-dasharray="4 6"/>
+                <g transform="translate(363 191) scale(1.3)"><use href="#unit"/></g>
+              </g>
+              <g class="diagram-part part-wall">
+                <path d="M528 174Q574 152 630 171T689 175M528 265Q577 285 635 264T689 263" fill="none" stroke="#7b9e74" stroke-width="5" stroke-linecap="round"/>
+                <path d="M530 217H681" stroke="#c3db9d" stroke-width="3"/>
+                <use href="#unit" x="552" y="217"/><use href="#unit" x="600" y="217"/><use href="#unit" x="648" y="217"/>
+              </g>
+              <g class="atom" aria-hidden="true">
+                <circle r="28" fill="none" stroke="#f6cb7e" stroke-width="1.6"/>
+                <circle r="17" fill="#f6cb7e" stroke="#fff0bc" stroke-width="1.7"/>
+                <text y="6" class="dark-letter">C</text>
+              </g>
+              <g class="diagram-labels">
+                <text x="130" y="327">Air</text><text x="358" y="327">Leaf</text><text x="605" y="327">Cell wall</text>
+              </g>
+            </svg>
+            <figcaption>Simplified diagram</figcaption>
+          </figure>
+
+          <div class="lab-controls">
+            <div class="stages" role="group" aria-label="Stages of the carbon trace">
+              <button type="button" data-stage-button="0" aria-pressed="true"><span>1</span> Carbon dioxide</button>
+              <button type="button" data-stage-button="1" aria-pressed="false"><span>2</span> Sugar</button>
+              <button type="button" data-stage-button="2" aria-pressed="false"><span>3</span> Cellulose</button>
+            </div>
+            <div class="stage-readout" aria-live="polite">
+              <div data-stage-detail><h3>Carbon dioxide enters the leaf</h3><p>Carbon dioxide diffuses through a tiny pore called a stoma. The highlighted carbon atom travels with it.</p></div>
+              <div data-stage-detail><h3>Carbon becomes part of sugar</h3><p>Photosynthesis uses light energy to make sugars from carbon dioxide and water. The atom is now part of a sugar molecule.</p></div>
+              <div data-stage-detail><h3>Sugar becomes part of the plant</h3><p>The plant can link glucose units into cellulose. Cellulose in cell walls is part of the plant's dry mass.</p></div>
+            </div>
+          </div>
+        </div>
+
+        <details class="diagram-source">
+          <summary>Carbon flow diagram</summary>
+          <pre><code class="language-mermaid">flowchart LR
+    air["Carbon dioxide in air"] -->|enters through a stoma| leaf["Leaf"]
+    leaf -->|photosynthesis| sugar["Carbon in sugar"]
+    sugar -->|linked glucose units| wall["Cellulose in a cell wall"]</code></pre>
+        </details>
+        <details class="recall">
+          <summary>Name the three places the carbon appears, then check</summary>
+          <p>It starts in carbon dioxide in the air, becomes part of a sugar made in the leaf, and ends up in a cellulose chain in a cell wall. Those are three different molecules or structures containing the same atom.</p>
+        </details>
+      </section>
+
+      <section class="block film-section" id="film" aria-labelledby="film-title">
+        <div class="section-head">
+          <span class="section-number" aria-hidden="true">03</span>
+          <h2 id="film-title">Watch it happen</h2>
+        </div>
+        <div class="media-layout">
+          <div>
+            <div class="film">
+              <video controls playsinline preload="metadata" poster="/demo/film-poster.webp" aria-label="Follow the carbon. Narrated Manim animation." src="/demo/media/video">
+                <track kind="captions" srclang="en" label="English captions" src="/demo/carbon.vtt" default>
+                <track kind="chapters" srclang="en" label="Chapters" src="/demo/carbon-chapters.vtt">
+              </video>
+            </div>
+            <div class="film-chapters" role="group" aria-label="Jump to a point in the film" hidden>
+              <button type="button" data-seek="0"><span>0:00</span> Enter the leaf</button>
+              <button type="button" data-seek="4.75"><span>0:05</span> Make sugars</button>
+              <button type="button" data-seek="8.21"><span>0:08</span> Build tissue</button>
+            </div>
+          </div>
+          <div class="listen">
+            <h3>Listen instead</h3>
+            <p>The same explanation, with a transcript you can read along with.</p>
+            <audio controls preload="metadata" src="/demo/media/audio" aria-label="Audio-only explanation"></audio>
+            <details>
+              <summary>Read the transcript</summary>
+              <p>A leaf takes in carbon dioxide from the air. With water and light energy, it makes sugars. The plant uses some of those sugars to build dry matter, including cellulose in stems and leaves. The carbon in that new material came from the air.</p>
+            </details>
+            <p>Replay the part about sugars. Which inputs supply matter? Which supplies energy?</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="block" id="measure" aria-labelledby="measure-title">
+        <div class="section-head">
+          <span class="section-number" aria-hidden="true">04</span>
+          <div>
+            <h2 id="measure-title">Two plants weigh the same</h2>
+            <p>Which one gained dry mass?</p>
+          </div>
+        </div>
+        <div class="measure-layout">
+          <div class="measure-notes">
+            <p>Two seedlings finish at 40 g each. To compare how much solid material they added, weigh them again after drying them to remove their water.</p>
+            <p>The starting row comes from a matching seedling dried at the beginning. These example weights are for practice.</p>
+            <details class="mass-data" open>
+              <summary>Mass readings</summary>
+              <table>
+                <thead><tr><th scope="col">Sample</th><th scope="col">Fresh</th><th scope="col">Dry</th></tr></thead>
+                <tbody data-mass-data>
+                  <tr><th scope="row">Starting sample</th><td>24 g</td><td>4 g</td></tr>
+                  <tr><th scope="row">Seedling A</th><td>40 g</td><td>4 g</td></tr>
+                  <tr><th scope="row">Seedling B</th><td>40 g</td><td>8 g</td></tr>
+                </tbody>
+              </table>
+            </details>
+          </div>
+          <figure class="mass-chart" data-mass-chart hidden>
+            <div class="chart-top">
+              <figcaption>Seedlings on the scale</figcaption>
+              <div class="mass-modes" role="group" aria-label="Mass measurement">
+                <button type="button" data-mass-mode="fresh" aria-pressed="true">Fresh</button>
+                <button type="button" data-mass-mode="dry" aria-pressed="false">Dry</button>
+              </div>
+            </div>
+            <div class="mass-plot" data-mass-plot="fresh">
+              <div class="mass-row"><span>Start</span><meter min="0" max="40" value="0"></meter><strong></strong></div>
+              <div class="mass-row"><span>A</span><meter min="0" max="40" value="0"></meter><strong></strong></div>
+              <div class="mass-row"><span>B</span><meter min="0" max="40" value="0"></meter><strong></strong></div>
+              <div class="mass-axis" aria-hidden="true"><span>0</span><span>10</span><span>20</span><span>30</span><span>40 g</span></div>
+            </div>
+            <p class="mass-reading" data-mass-reading role="status">Fresh mass includes the water inside each seedling.</p>
+          </figure>
+        </div>
+        <div class="measure-question">
+          <h3>Use the starting sample. Which seedling gained dry mass?</h3>
+          <div class="answers prediction-options" role="group" aria-label="Compare the seedlings' dry mass" data-question>
+            <button type="button" aria-pressed="false" data-feedback="Seedling A still weighs 4 g after drying, the same as the starting sample. Compare the dry readings for the other seedling.">Only A</button>
+            <button type="button" aria-pressed="false" data-correct="true" data-feedback="Yes. B went from 4 g to 8 g of dry mass, a gain of 4 g. The scale tells us how much dry material was added. To trace its carbon, we need other evidence.">Only B</button>
+            <button type="button" aria-pressed="false" data-feedback="Both gained fresh mass. Dry mass tells a different story because it excludes water. Compare each dry reading with 4 g.">Both seedlings</button>
+            <p class="feedback" role="status"></p>
+          </div>
+          <noscript><p>Seedling B gained 4 g of dry mass. A stayed at 4 g.</p></noscript>
+        </div>
+        <details class="water-model">
+          <summary>Change the water in a sample</summary>
+          <p>Imagine the same dried material with different amounts of water. Keep the dry mass at 8 g and see what the scale reads.</p>
+          <p class="mass-equation"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>m</mi><mtext>fresh</mtext></msub><mo>=</mo><msub><mi>m</mi><mtext>dry</mtext></msub><mo>+</mo><msub><mi>m</mi><mtext>water</mtext></msub></mrow><annotation encoding="application/x-tex">m_{\text{fresh}} = m_{\text{dry}} + m_{\text{water}}</annotation></semantics></math></span></p>
+          <div class="water-controls" data-water-controls hidden>
+            <div>
+              <label for="water-mass">Water in the sample</label>
+              <input id="water-mass" type="range" min="0" max="32" value="32" aria-valuetext="32 grams of water, 40 grams fresh mass">
+              <div class="water-axis" aria-hidden="true"><span>0 g</span><span>32 g</span></div>
+            </div>
+            <dl class="water-readout">
+              <div><dt>Dry</dt><dd><span data-dry-mass>8</span> g</dd></div>
+              <div><dt>Water</dt><dd data-water-reading>32 g</dd></div>
+              <div><dt>Fresh</dt><dd data-fresh-reading>40 g</dd></div>
+            </dl>
+          </div>
+          <p>With 12 g of water, 8 g of dry material brings the fresh mass to 20 g.</p>
+        </details>
+      </section>
+
+      <section class="block" id="experiment" aria-labelledby="experiment-title">
+        <div class="section-head">
+          <span class="section-number" aria-hidden="true">05</span>
+          <div>
+            <h2 id="experiment-title">Design a fair test</h2>
+            <p>Can changing the supply of carbon dioxide affect how much dry mass a plant gains?</p>
+          </div>
+        </div>
+        <div class="trial">
+          <div class="trial-notes">
+            <h3>Two groups of seedlings</h3>
+            <p>Start with similar seedlings and equal growing time. Hold water, nutrients, and temperature steady. Decide what to change and what to measure.</p>
+            <details><summary>Give me a hint</summary><p>One difference should answer the question you asked. Pick a measurement that still works if one group holds more water.</p></details>
+            <details><summary>Compare with a worked design</summary><p>Change only the CO₂ level. Keep light and the other growing conditions equal. Compare the dry mass gains of the two groups.</p></details>
+          </div>
+          <form class="trial-form" data-trial hidden>
+            <label for="trial-change">What differs between the groups?</label>
+            <select id="trial-change" name="change" required>
+              <option value="">Choose a comparison</option>
+              <option value="carbon">CO₂ only</option>
+              <option value="both">CO₂ and light</option>
+              <option value="light">Light only</option>
+            </select>
+            <label for="trial-measure">What do you compare at the end?</label>
+            <select id="trial-measure" name="measurement" required>
+              <option value="">Choose a measurement</option>
+              <option value="fresh">Fresh mass</option>
+              <option value="dry">Dry mass</option>
+              <option value="height">Stem height</option>
+            </select>
+            <button type="submit" class="primary">Check my test</button>
+            <div class="trial-result" role="status" aria-atomic="true"><p data-trial-change></p><p data-trial-measurement></p></div>
+          </form>
+        </div>
+      </section>
+
+      <section class="block transfer" id="test" aria-labelledby="test-title">
+        <div class="section-head">
+          <span class="section-number" aria-hidden="true">06</span>
+          <h2 id="test-title">Try a different plant</h2>
+        </div>
+        <div class="exit-note">
+          <div>
+            <h3>Explain it in your own words</h3>
+            <p>Give a friend two sentences. Where did the carbon in a new stem come from, and what role did sunlight play?</p>
+            <button type="button" class="print-sheet" data-print-sheet hidden>Print the field sheet</button>
+          </div>
+          <div>
+            <label for="exit-answer">Your field note</label>
+            <textarea id="exit-answer" rows="3"></textarea>
+            <details><summary>Compare with a worked answer</summary><p>Carbon enters the leaves as carbon dioxide and becomes part of sugars that the plant uses to build tissue. Sunlight provides the energy for making those sugars.</p></details>
+          </div>
+        </div>
+        <div class="test-layout">
+          <div class="case">
+            <h3>A plant under water</h3>
+            <p>A pondweed grows entirely below the surface. Its leaves have light, and carbon dioxide is dissolved in the water.</p>
+            <details><summary>Give me a hint</summary><p>Start with the carbon atom. Ask where the leaf can get the same molecule underwater.</p></details>
+          </div>
+          <div class="question">
+            <h3>Where does carbon in the pondweed's new tissue come from?</h3>
+            <div class="answers" role="group" aria-label="Choose the pondweed's carbon source" data-question>
+              <button type="button" aria-pressed="false" data-feedback="Water contains hydrogen and oxygen. The dissolved carbon dioxide supplies the carbon.">The water molecules themselves</button>
+              <button type="button" aria-pressed="false" data-correct="true" data-feedback="Yes. The source is still carbon dioxide. This time the leaf gets it from the surrounding water.">Carbon dioxide dissolved in the water</button>
+              <button type="button" aria-pressed="false" data-feedback="Both plants need light energy. For the carbon atoms, look for carbon dioxide in the water.">The sunlight reaching the leaves</button>
+              <p class="feedback" role="status"></p>
+            </div>
+            <noscript><p>The source is carbon dioxide dissolved in the surrounding water.</p></noscript>
+          </div>
+        </div>
+      </section>
+
+      <aside class="takeaway" aria-label="Lesson takeaway">
+        <p>Carbon dioxide supplies the carbon. Light supplies the energy.</p>
+        <a class="primary" href="/?new=1">Create a lesson <span aria-hidden="true">↗</span></a>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="wrap footer">
+    <div>
+      <p>Sources</p>
+      <ul>
+        <li><a href="https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis" rel="noreferrer">OpenStax Biology 2e, Overview of Photosynthesis</a></li>
+        <li><a href="https://openstax.org/books/biology-2e/pages/3-2-carbohydrates" rel="noreferrer">OpenStax Biology 2e, Carbohydrates</a></li>
+      </ul>
+    </div>
+    <a href="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc" rel="noreferrer">Leaf photograph via Unsplash</a>
+  </footer>
+
+  <article class="field-sheet" aria-labelledby="field-sheet-title">
+    <header><p>Lesson Studio · Plant growth</p><h2 id="field-sheet-title">Carbon field sheet</h2></header>
+    <p>Name __________________________________________ Date ____________________</p>
+    <section>
+      <h3>1. Trace the carbon</h3>
+      <p>Follow one carbon atom from carbon dioxide in the air into a cell wall. Name each stop.</p>
+      <div class="writing-lines" aria-hidden="true"></div>
+    </section>
+    <section>
+      <h3>2. Read the scale</h3>
+      <p>The dry starting mass was 4 g. Both seedlings finish at 40 g fresh. When dried, A weighs 4 g and B weighs 8 g. Which added dry mass, and by how much?</p>
+      <div class="writing-lines" aria-hidden="true"></div>
+    </section>
+    <section>
+      <h3>3. Plan the comparison</h3>
+      <p>How would you test the effect of carbon dioxide on growth? Name one thing you would change, two things you would hold fixed, and one thing you would measure.</p>
+      <div class="writing-lines" aria-hidden="true"></div>
+    </section>
+    <section>
+      <h3>4. Transfer it</h3>
+      <p>Where can submerged pondweed get carbon dioxide? What role does light play?</p>
+      <div class="writing-lines" aria-hidden="true"></div>
+    </section>
+  </article>
+</body>
+</html>

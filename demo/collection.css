@@ -1,0 +1,39 @@
+.collection-head { padding-block: clamp(2.7rem, 6vw, 5.5rem) clamp(1.5rem, 3.5vw, 3.1rem); }
+.collection-head h1 { font: 600 clamp(3.4rem, 8vw, 7.25rem)/.95 var(--serif); letter-spacing: -.055em; }
+.collection-head p { margin-top: 1rem; max-width: 48ch; color: var(--muted); }
+.lessons {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(.8rem, 2.4vw, 2rem);
+  margin-bottom: clamp(2.3rem, 5vw, 4.5rem);
+}
+.lesson { position: relative; display: flex; flex-direction: column; border: 1px solid var(--line); color: var(--tile-ink); background: var(--tile-bg); }
+.lesson .cover { width: 100%; height: auto; aspect-ratio: 1.55; object-fit: cover; }
+.lesson-copy { padding: clamp(.9rem, 2vw, 1.5rem); }
+.lesson h2 { font: 600 clamp(1.55rem, 2.66vw, 2.45rem)/1.04 var(--serif); letter-spacing: -.038em; margin-block: .37rem .6rem; }
+.lesson h2 a { text-decoration: none; }
+.lesson h2 a::after { content: ""; position: absolute; inset: 0; }
+.lesson:hover h2 a, .lesson:focus-within h2 a { text-decoration: underline; }
+.lesson:focus-within { outline: 3px solid var(--focus); outline-offset: 3px; }
+.lesson .subject { font-size: .78rem; font-weight: 800; }
+.lesson p:last-child { font-size: .89rem; }
+.plant { --tile-bg: #e9efda; --tile-ink: #25362a; }
+.plant .cover { object-position: 50% 55%; }
+.calculator { --tile-bg: #192534; --tile-ink: #edeff5; }
+.calculator h2 { font-family: Manrope, sans-serif; font-weight: 800; }
+.calculator .cover { display: grid; place-content: center; gap: .5rem; padding: .7rem; background: #101721; color: #99e6d0; text-align: center; }
+.calculator code, .calculator .cover p { font: 750 clamp(1.5rem, 2.8vw, 2.8rem)/1 var(--mono); }
+.calculator .cover s { margin-right: .7rem; color: #ffb2a8; }
+.archive { --tile-bg: #ece3d0; --tile-ink: #292820; }
+.archive .cover { object-position: 50% 31%; }
+
+@media (max-width: 760px) {
+  .lessons { grid-template-columns: 1fr; }
+  .lesson { display: grid; grid-template-columns: minmax(0, .76fr) minmax(0, 1fr); }
+  .lesson .cover { height: 100%; min-height: 10rem; }
+  .calculator code, .calculator .cover p { font-size: clamp(1rem, 4.4vw, 2.3rem); }
+}
+@media (max-width: 410px) {
+  .lesson { grid-template-columns: 1fr; }
+  .lesson .cover { aspect-ratio: 2.15; min-height: 0; }
+}
